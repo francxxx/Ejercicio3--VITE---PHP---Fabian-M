@@ -42,7 +42,7 @@
 
                             Un diseñador gráfico con esta trayectoria representa la combinación entre conocimiento, creatividad, evolución y pasión por el diseño, convirtiendo cada proyecto en una oportunidad para comunicar de manera efectiva y dejar una huella visual.</p>
                             
-                            <a href="#" class="boton"></a>
+                            <a href="#" class="boton">CLICK AQUÍ</a>
                         </div>
                 </article>
 
@@ -66,7 +66,7 @@
                         <p>El branding y la identidad visual son elementos fundamentales para construir la personalidad y el reconocimiento de una marca. El branding define la esencia, los valores y la forma en que una empresa quiere conectar con su público, mientras que la identidad visual transforma esa esencia en elementos gráficos como el logotipo, los colores, la tipografía y el estilo visual.
 
                         Una identidad visual bien desarrollada permite transmitir profesionalidad, coherencia y confianza, logrando que una marca sea fácilmente reconocible y memorable. A través del diseño, cada elemento visual comunica quién es la marca y qué la hace diferente.</p>
-                        <a href="#" class="boton"></a>
+                        <a href="#" class="boton">CLICK AQUÍ</a>
                     </div>
                 </article>
 
@@ -88,7 +88,7 @@
                     <div>
                         <h3>DISEÑO WEB</h3>
                         <p>El diseño web es la disciplina encargada de planificar, crear y organizar la apariencia y el funcionamiento visual de un sitio web. Su objetivo es ofrecer una experiencia atractiva, intuitiva y accesible para los usuarios, combinando aspectos como la distribución de los elementos, la tipografía, los colores, las imágenes y la navegación. Un buen diseño web no solo mejora la estética de una página, sino que también facilita el acceso a la información, fortalece la identidad de una marca y contribuye a alcanzar los objetivos del sitio, ya sea informar, vender productos o prestar servicios.</p>
-                         <a href="#" class="boton"></a>
+                         <a href="#" class="boton">CLICK AQUÍ</a>
                     </div>
                 </article>
 
@@ -110,7 +110,7 @@
                     <div>
                         <h3>DISEÑO Y ESTAMPADO TEXTIL</h3>
                         <p>El diseño textil es una disciplina creativa que se enfoca en la creación de estampados, tejidos, colores y texturas para la fabricación de telas utilizadas en la moda, la decoración y otros productos. Combina conocimientos de arte, diseño y tecnología para desarrollar materiales que sean tanto funcionales como estéticamente atractivos. Además de aportar identidad y valor a los productos, el diseño textil actualmente incorpora prácticas sostenibles e innovaciones que buscan reducir el impacto ambiental de la industria.</p>
-                        <a href="#" class="boton"></a>
+                        <a href="#" class="boton">CLICK AQUÍ</a>
                     </div>
                 </article>
 
@@ -264,7 +264,7 @@
                             </a>
                             </li>
                         </ul>
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d27797.709152200277!2d-2.019280692396988!3d43.29778607870138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAv.%20Carlos%20I%2C%20Edificio%2015%2C%20Piso%206-%22B%22%2C%2020011%20Donostia%20%2F%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa!5e1!3m2!1ses!2ses!4v1784719392038!5m2!1ses!2ses" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d27797.709152200277!2d-2.019280692396988!3d43.29778607870138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAv.%20Carlos%20I%2C%20Edificio%2015%2C%20Piso%206-%22B%22%2C%2020011%20Donostia%20%2F%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa!5e1!3m2!1ses!2ses!4v1784719392038!5m2!1ses!2ses" width="100%" height="410" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                         </div>
                     </div>
                 </article>

@@ -42,7 +42,7 @@
 
                             Esperientzia maila honetako diseinatzaile grafiko batek ezagutza, sormena, bilakaera eta diseinuarekiko grina konbinatzen ditu, proiektu bakoitza eraginkortasunez komunikatzeko eta eragin bisual iraunkorra uzteko aukera bihurtuz.</p>
                             
-                            <a href="#" class="boton"></a>
+                            <a href="#" class="boton">EGIN KLIK HEMEN</a>
                         </div>
                 </article>
 
@@ -66,7 +66,7 @@
                         <p>Marka-marka eta identitate bisuala funtsezko elementuak dira marka baten nortasuna eta aitortza eraikitzeko. Markak funtsa, balioak eta enpresa batek bere publikoarekin nola konektatu nahi duen definitzen ditu, identitate bisualak, berriz, funtsa elementu grafikoetan eraldatzen du, hala nola logotipoan, koloreetan, tipografian eta estilo bisualean.
 
                         Identitate bisual ondo garatutako batek profesionaltasuna, koherentzia eta konfiantza transmititzen ditu, marka erraz ezagutu eta gogoangarria bihurtuz. Diseinuaren bidez, elementu bisual bakoitzak marka nor den eta zerk egiten duen bakarra komunikatzen du.</p>
-                        <a href="#" class="boton"></a>
+                        <a href="#" class="boton">EGIN KLIK HEMEN</a>
                     </div>
                 </article>
 
@@ -88,7 +88,7 @@
                     <div>
                         <h3>WEB DISEINUA</h3>
                         <p>Web diseinua webgune baten itxura eta funtzionalitate bisuala planifikatzeaz, sortzeaz eta antolatzeaz arduratzen den diziplina da. Bere helburua erabiltzaileentzako esperientzia erakargarria, intuitiboa eta eskuragarria eskaintzea da, elementuen diseinua, tipografia, koloreak, irudiak eta nabigazioa bezalako alderdiak konbinatuz. Web diseinu onak ez du orrialde baten estetika hobetzen bakarrik, baita informaziorako sarbidea errazten du, markaren identitatea indartzen du eta gunearen helburuak lortzen laguntzen du, dela informatzea, produktuak saltzea edo zerbitzuak eskaintzea.</p>
-                         <a href="#" class="boton"></a>
+                         <a href="#" class="boton">EGIN KLIK HEMEN</a>
                     </div>
                 </article>
 
@@ -110,7 +110,7 @@
                     <div>
                         <h3>EHUNGINTZA DISEINUA ETA INPRIMAKETA</h3>
                         <p>Ehunen diseinua diziplina sortzailea da, modan, etxeko dekorazioan eta beste produktu batzuetan erabiltzen diren ehunak fabrikatzeko ereduak, ehundurak, koloreak eta ehundurak sortzean oinarritzen dena. Artearen, diseinuaren eta teknologiaren ezagutza konbinatzen ditu funtzionalak eta estetikoki atseginak diren materialak garatzeko. Produktuei nortasuna eta balioa gehitzeaz gain, ehunen diseinuak gaur egun praktika eta berrikuntza iraunkorrak barneratzen ditu, industriaren ingurumen-inpaktua murrizteko helburuarekin.</p>
-                        <a href="#" class="boton"></a>
+                        <a href="#" class="boton">EGIN KLIK HEMEN</a>
                     </div>
                 </article>
 
@@ -264,7 +264,7 @@
                             </a>
                             </li>
                         </ul>
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d27797.709152200277!2d-2.019280692396988!3d43.29778607870138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAv.%20Carlos%20I%2C%20Edificio%2015%2C%20Piso%206-%22B%22%2C%2020011%20Donostia%20%2F%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa!5e1!3m2!1ses!2ses!4v1784719392038!5m2!1ses!2ses" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d27797.709152200277!2d-2.019280692396988!3d43.29778607870138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAv.%20Carlos%20I%2C%20Edificio%2015%2C%20Piso%206-%22B%22%2C%2020011%20Donostia%20%2F%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa!5e1!3m2!1ses!2ses!4v1784719392038!5m2!1ses!2ses" width="100%" height="410" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                         </div>
                     </div>
                 </article>

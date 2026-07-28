@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
+<html lang="<?= e($lang ?? env('LANG_DEFAULT', 'eu')) ?>">
   <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="<?= asset('favicon.svg') ?>">

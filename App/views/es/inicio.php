@@ -20,7 +20,7 @@
         
         <h1>Fabian C. Mongrut</h1>
         <p class="header01__text">Bienvenido a un lugar donde la imaginación no tiene límites y donde cada proyecto representa una nueva oportunidad para marcar la diferencia.</p>
-        <a href="#showroom-recursos" class="boton">CLICK AQUI</a>
+        <a href="/es/mis-servicios" class="boton">CONOCE MIS SERVICIOS</a>
       </div>
     </header>
 
@@ -63,7 +63,7 @@
                     <div>
                         <h3>DISEÑO GRÁFICO</h3>
                         <p>Un diseñador gráfico utiliza herramientas digitales y conocimientos de composición, color, tipografía y creatividad para crear piezas visuales que informen, inspiren o persuadan. Además de la estética, busca resolver problemas de comunicación y fortalecer la identidad de marcas, empresas e instituciones.</p>
-                        <a href="#" class="boton">LEER MÁS</a>
+                        <a href="/es/mis-servicios" class="boton">LEER MÁS</a>
                     </div>
                 </article>
 
@@ -86,7 +86,7 @@
                     <div>
                         <h3>DISEÑO TEXTIL</h3>
                         <p>Su objetivo es combinar creatividad, funcionalidad y técnica para crear diseños originales que respondan a las tendencias del mercado, las necesidades de los clientes y los procesos de producción. Un diseñador textil trabaja con colores, formas, ilustraciones y materiales para desarrollar colecciones que aporten identidad y valor a una marca o producto.</p>
-                        <a href="#" class="boton">LEER MÁS</a>
+                        <a href="/es/mis-servicios" class="boton">LEER MÁS</a>
                     </div>
                 </article>
 
@@ -107,7 +107,7 @@
                     <div>
                         <h3>DISEÑO WEB</h3>
                         <p>Un diseñador web es el profesional encargado de crear la apariencia visual, la estructura y la experiencia de usuario de un sitio web. Su objetivo es desarrollar páginas atractivas, funcionales y fáciles de navegar, garantizando que la información sea clara y accesible desde cualquier dispositivo.</p>
-                        <a href="#" class="boton">LEER MÁS</a>
+                        <a href="/es/mis-servicios" class="boton">LEER MÁS</a>
                     </div>
                 </article>
 

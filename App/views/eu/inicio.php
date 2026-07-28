@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
+<html lang="<?= e($lang ?? env('LANG_DEFAULT', 'eu')) ?>">
   <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="<?= asset('favicon.svg') ?>">
-    <link rel="canonical" href="<?= url('/') ?>">
-    <title>Nuestra panaderia</title>
-    <meta name="description" content="Panaderia y pasteleria artesana con panes, bolleria y productos recien hechos.">
+    <link rel="canonical" href="<?= url('/eu') ?>">
+    <title>Fabian C. Mongrut | Diseinu grafikoa, webgunea eta ehungintza</title>
+    <meta name="description" content="Fabian C. Mongruten diseinu grafiko, web diseinu eta ehungintza diseinu proiektuak ezagutu.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?= vite_tags($route['resources'] ?? null) ?>
@@ -14,12 +14,11 @@
     <?php require app_path('includes/eu/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
+      <img class="header01__media" src="<?= asset('assets/img/test/office.avif') ?>" alt="Diseinu estudio bateko lan-eremua">
       <div class="header01__content">
-        <p class="header01__eyebrow">Header 01</p>
-        <h1>Showroom de resources</h1>
-        <p class="header01__text">Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem et simulacrum.</p>
-        <a href="#showroom-recursos" class="boton">Ver recursos</a>
+        <h1>Fabian C. Mongrut</h1>
+        <p class="header01__text">Imajinazioak mugarik ez duen lekura ongietorria: proiektu bakoitza aldea sortzeko aukera berria da.</p>
+        <a href="/eu/nire-zerbitzuak" class="boton">EZAGUTU NIRE ZERBITZUAK</a>
       </div>
     </header>
 
@@ -30,16 +29,17 @@
         <!-- Art14 -->
         <article class="art14">
           <div class="content">
-            <h2>Presentación de la empresa</h2>
-            <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem et simulacrum. Morpheus quaerat optionem, pillula rubra aperiam systema et realitatem. Agent Smith recusandae Zion, dum machinae architecto mundum regunt et Trinity viam demonstrat.</p>
-            <img src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
+            <h2>FABIAN C. MONGRUT</h2>
+            <p>Fabian Mongrut naiz, diseinatzaile grafikoa, web diseinatzailea eta ehungintza diseinatzailea. 20 urte baino gehiagoko esperientzia dut sektore grafikoan eta ehungintzan. Nire ibilbidean identitate korporatiboko, diseinu editorialeko, publizitateko, web garapeneko eta moda-industriarako estanpatuen sorkuntzako proiektuak garatu ditut, sormena, berrikuntza eta ikuspegi estrategikoa proiektu bakoitzean uztartuz.</p>
+            <p>Nire esperientziari esker, ideiak bezero bakoitzaren beharretara egokitutako irtenbide bisual funtzional eta erakargarri bihurtzen ditut. Komunikatu, inspiratu eta eragina sortzen duten diseinuak egitea dut gustuko, azken joerak oinarri tekniko sendoarekin eta kalitatearekiko konpromisoarekin uztartuta.</p>
+            <img src="<?= asset('assets/img/test/inicio fra.avif') ?>" alt="Fabian Mongrut, diseinatzailea">
           </div>
         </article>
       </section>
 
-      <section>
+      <section id="zerbitzuak">
         <!-- sección de servicios -->
-        <h2>Nuestros servicios</h2>
+        <h2>HAUXE DA EGITEN DUDANA...</h2>
 
         <!-- Artículo 13-->
         <!-- Servicio de pintor -->
@@ -48,20 +48,19 @@
                 alt="" 
                 title=""
                 srcset="
-                <?= asset('assets/img/test/dummy_1800.avif') ?> 1800w,
-                <?= asset('assets/img/test/dummy_1200.avif') ?> 1200w
+                <?= asset('assets/img/test/diseño3.avif') ?> 1800w,
+                <?= asset('assets/img/test/diseño2.avif') ?> 1200w
                 "
                 sizes="
                 (max-width:800px) 900px,
                 1500px
                 "
-                src="<?= asset('assets/img/test/dummy_1200.avif') ?>"          
+                src="<?= asset('assets/img/test/diseño2.avif') ?>"
             >
             <div>
-                <h3>servicio de pintor</h3>
-                <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem et simulacrum. Morpheus quaerat optionem, pillula rubra aperiam systema et realitatem.</p>
-                <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Agent Smith erroribus reiciendis et Zion libertatem defendit.</p>
-                <a href="#" class="boton">CTA</a>
+                <h3>DISEINU GRAFIKOA</h3>
+                <p>Diseinatzaile grafiko batek tresna digitalak eta konposizio, kolore, tipografia eta sormenari buruzko ezagutzak erabiltzen ditu informatu, inspiratu edo konbentzitzen duten piezak sortzeko. Estetikaz gain, komunikazio-arazoak konpontzea eta marka, enpresa zein erakundeen identitatea indartzea du helburu.</p>
+                <a href="/eu/nire-zerbitzuak" class="boton">GEHIAGO IRAKURRI</a>
             </div>
         </article>
 
@@ -72,20 +71,39 @@
                 alt="" 
                 title=""
                 srcset="
-                <?= asset('assets/img/test/dummy_1800.avif') ?> 1800w,
-                <?= asset('assets/img/test/dummy_1200.avif') ?> 1200w
+                <?= asset('assets/img/test/textil3.avif') ?> 1800w,
+                <?= asset('assets/img/test/textil2.avif') ?> 1200w
                 "
                 sizes="
                 (max-width:800px) 900px,
                 1500px
                 "
-                src="<?= asset('assets/img/test/dummy_1200.avif') ?>"          
+                src="<?= asset('assets/img/test/textil2.avif') ?>"
             >
             <div>
-                <h3>Restaurador de muebles</h3>
-                <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Morpheus quaerat optionem, pillula rubra aperiam systema et realitatem.</p>
-                <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem et simulacrum.</p>
-                <a href="#" class="boton">CTA</a>
+                <h3>EHUNGINTZA DISEINUA</h3>
+                <p>Sormena, funtzionaltasuna eta teknika uztartzea du xede, merkatuaren joerei, bezeroen beharrei eta ekoizpen-prozesuei erantzuten dieten diseinu originalak sortzeko. Ehungintza diseinatzaileak koloreak, formak, ilustrazioak eta materialak lantzen ditu marka edo produktu bati nortasuna eta balioa ematen dioten bildumak garatzeko.</p>
+                <a href="/eu/nire-zerbitzuak" class="boton">GEHIAGO IRAKURRI</a>
+            </div>
+        </article>
+
+        <article class="art13">
+            <img
+                alt="Web diseinurako lanak"
+                srcset="
+                <?= asset('assets/img/test/web3.avif') ?> 1800w,
+                <?= asset('assets/img/test/web2.avif') ?> 1200w
+                "
+                sizes="
+                (max-width:800px) 900px,
+                1500px
+                "
+                src="<?= asset('assets/img/test/web2.avif') ?>"
+            >
+            <div>
+                <h3>WEB DISEINUA</h3>
+                <p>Web diseinatzailea webgune baten itxura bisuala, egitura eta erabiltzaile-esperientzia sortzeaz arduratzen den profesionala da. Orrialde erakargarriak, funtzionalak eta nabigatzeko errazak garatzen ditu, informazioa argi egon dadin eta edozein gailutatik eskuragarri izan dadin.</p>
+                <a href="/eu/nire-zerbitzuak" class="boton">GEHIAGO IRAKURRI</a>
             </div>
         </article>
 
@@ -95,7 +113,7 @@
         <!-- artForm02 ajax -->
         <article class="artForm02">          
 
-            <h2>Contacta con nosotros</h2>
+            <h2>JARRI NIREKIN HARREMANETAN</h2>
             <div>
                 <div class="contenedor-form">
                 
@@ -105,9 +123,9 @@
                 <!-- MODAL QUE SALE CUANDO SE ENVÍA EL FORM CON ÉXITO -->
                 <div id="modal_envio">
                     <!-- nuestro modal con html y css -->
-                    <h3 id="h3_modal_envio">Matrix ipsum modal</h3>
-                    <p id="p_modal_envio">Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem et simulacrum.</p>
-                    <div class="boton" id="boton_modal_envio">Escribir otra consulta</div>
+                    <h3 id="h3_modal_envio">Zure mezua bidali da</h3>
+                    <p id="p_modal_envio">Eskerrik asko nirekin harremanetan jartzeagatik. Ahalik eta lasterren erantzungo dizut.</p>
+                    <div class="boton" id="boton_modal_envio">Beste kontsulta bat idatzi</div>
                 </div>
 
                 <form id="idForAjax" action="/app/artForm02" method="post">
@@ -115,42 +133,42 @@
                     <p class="error" id="errorForm02"></p>
 
                     <!-- nombre -->
-                    <label for="nombreAjax">Nombre *</label>
-                    <input type="text" id="nombreAjax" name="nombre" placeholder="Escribe aquí tu nombre *">
+                    <label for="nombreAjax">Izena *</label>
+                    <input type="text" id="nombreAjax" name="nombre" placeholder="Idatzi hemen zure izena *">
 
                     <!-- teléfono -->
-                    <label for="telefonoAjax">Teléfono *</label>
-                    <input type="tel" id="telefonoAjax" name="telefono" placeholder="Escribe aquí tu teléfono *">
+                    <label for="telefonoAjax">Telefonoa *</label>
+                    <input type="tel" id="telefonoAjax" name="telefono" placeholder="Idatzi hemen zure telefonoa *">
 
                     <!-- Correo -->
-                    <label for="emailAjax">Correo Electrónico</label>
-                    <input type="email" id="emailAjax" name="email" placeholder="Escribe aquí tu correo electrónico">
+                    <label for="emailAjax">Posta elektronikoa</label>
+                    <input type="email" id="emailAjax" name="email" placeholder="Idatzi hemen zure posta elektronikoa">
 
                     <!-- Mensaje -->
-                    <label for="mensajeAjax">Escribe tu mensaje</label>
-                    <textarea name="mensaje" id="mensajeAjax" placeholder="Escribe aquí tu mensaje"></textarea>
+                    <label for="mensajeAjax">Idatzi zure mezua</label>
+                    <textarea name="mensaje" id="mensajeAjax" placeholder="Idatzi hemen zure mezua"></textarea>
 
                     <!-- términos -->
                     <div class="horizontal">
-                    <label for="terminosAjax">Aceptar términos y condiciones de privacidad</label>
+                    <label for="terminosAjax">Pribatutasun-baldintzak onartzea</label>
                     <input type="checkbox" name="terminos" id="terminosAjax">
                     </div>
                     
 
                     <!-- captcha -->
-                    <label for="respuesta">Resuelve</label>
+                    <label for="respuesta">Ebatzi</label>
                     <div class="horizontal">
                     <span id="num1ajax"></span>
                     <span id="operadorajax"></span>
                     <span id="num2ajax"></span>
-                    <input type="text" name="respUser" id="respuestaajax" placeholder="Respuesta" autocomplete="off">
+                    <input type="text" name="respUser" id="respuestaajax" placeholder="Erantzuna" autocomplete="off">
                     <input type="hidden" name="respSystem" id="respSystemajax" value="">
                     </div>
 
                     <input type="hidden" name="url" value="<?= e($url) ?>">
                     <input type="hidden" name="lang" value="<?= e($lang) ?>">
 
-                    <input type="submit" class="boton" value="Enviar" id="botonEnviarAjax">
+                    <input type="submit" class="boton" value="Bidali" id="botonEnviarAjax">
                 </form>
                 
                 <div class="moduloLoader01" id="moduloLoader01">

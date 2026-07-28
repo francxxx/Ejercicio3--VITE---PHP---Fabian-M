@@ -63,6 +63,10 @@ return [
                 'view' => 'equipo.php',
                 'resources' => 'src/assets/js/equipo.js',
             ],
+            '/eu/nire-zerbitzuak' => [
+                'view' => 'productos.php',
+                'resources' => 'src/assets/js/servicios.js',
+            ],
             '/eu/lege-oharra' => [
                 'view' => 'legal.php',
                 'resources' => 'src/assets/js/legal.js',

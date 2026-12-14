@@ -18,26 +18,26 @@
 // Configuración de fuentes
 @font-face {
     font-family: 'Quicksand';
-    src: url('../../fonts/src/assets/fonts/Quicksand-VariableFont_wght.ttf');
+    src: url('../../fonts/src/assets/fonts/PressStar2P-Regular.ttf');
 }
 
 
 // Variables del proyecto
 $fuenteTitulos:'Quicksand';
-$fuenteTextos:'PresStar2P-Regular';
+$fuenteTextos:'PressStart2P-Regular';
 
 
 
 $color00: rgb(11, 7, 96);
 $color00svg: invert(100%) sepia(100%) saturate(0%) hue-rotate(159deg) brightness(104%) contrast(104%);
 $color00bis: #ebebeb;
-$color01: #686868;
+$color01: #ffffff;
 $color01bis:rgb(201, 200, 200);
 $color01bis2: rgb(185, 183, 183);
 $color02: #008CD5;
 $color02bis: #6aaccf;
 $color02svg: invert(24%) sepia(13%) saturate(2279%) hue-rotate(161deg) brightness(96%) contrast(88%);
-$color03: #54595c;
+$color03: #ff0000;
 
 $color03svg: invert(39%) sepia(100%) saturate(384%) hue-rotate(346deg) brightness(102%) contrast(91%);
 
@@ -97,7 +97,7 @@ h4{
     color: $color01;
     font-size: 1rem;
     letter-spacing: 2px;
-    font-weight: 600;
+    font-weight: 800;
 }
 p, span, label{
     font-family: $fuenteTextos;

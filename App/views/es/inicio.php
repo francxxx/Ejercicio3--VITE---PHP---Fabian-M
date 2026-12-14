@@ -16,7 +16,7 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('assets/img/test/office.avif') ?>" alt="Escena de Matrix">
+      <img class="header01__media" src="<?= asset('assets/img/test/porpor.avif') ?>" alt="Escena de Matrix">
       <div class="header01__content">
         
         <h1>Fabian C. Mongrut</h1>

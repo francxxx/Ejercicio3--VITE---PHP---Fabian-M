@@ -116,7 +116,7 @@
                 <!-- artForm02 ajax -->
                 <article class="artForm02">          
 
-                    <h2>CONTACTA CON NOSOTROS</h2>
+                    <h2>CONTACTAR</h2>
                     <div>
                         <div class="contenedor-form">
                         
@@ -240,8 +240,7 @@
                         <ul>
                             <li>
                             <a href="tel:+34943123123" target="_blank">
-                                <img src="<?= asset('assets/img/icons/tel.svg') ?>" alt="" title="">
-                                <span>688 781 514</span>
+                                
                             </a>
                             </li>
                             <li>
@@ -258,8 +257,7 @@
                             </li>
                             <li>
                             <a href="https://maps.app.goo.gl/Kh7rZM3WF1chSZSj7" target="_blank">
-                                <img src="<?= asset('assets/img/icons/map-pin-solid.svg') ?>" alt="" title="">
-                                <span>Av. Carlos I, Edificio 15, Piso 6-"B", 20011 Donostia / San Sebastián, Gipuzkoa</span>
+                                
                             </a>
                             </li>
                         </ul>

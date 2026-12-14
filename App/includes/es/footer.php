@@ -46,6 +46,6 @@
   </div>
 
   <div class="footer01__bottom">
-    <p>Desarrollado por fracefamosa &copy; <?= date('Y') ?> Todos los derechos reservados.</p>
+    <p>Desarrollado por frace &copy; <?= date('Y') ?> Todos los derechos reservados.</p>
   </div>
 </footer>

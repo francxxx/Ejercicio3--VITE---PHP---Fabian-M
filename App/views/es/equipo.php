@@ -5,9 +5,10 @@
     <link rel="icon" type="image/svg+xml" href="<?= asset('favicon.svg') ?>">
     <link rel="canonical" href="<?= url('/quienes-somos') ?>">
     <title>quien soy</title>
-    <meta name="description" content="Conoce al equipo de panaderos y pasteleros que trabaja cada dia en nuestro obrador.">
+    <meta name="description" content="Diseñador grafico preparado para lo que desee.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php require app_path('includes/cookielad.php'); ?>
     <?= vite_tags($route['resources'] ?? null) ?>
   </head>
   <body>
@@ -76,30 +77,31 @@
 
            
             <article class="art09">
-              <h3>CONCEPTOS DE DISEÑO</h3>
-              <div class="art09-content">
-                <div class="contenedor-lista">
-                  <h4>ºAyuda a lograr que un diseño sea funcional</h4>
-                  <ul>
-                    <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Equilibrio.</span></li>
-                    <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Contraste.</span></li>
-                    <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Énfasis.</span></li>
-                    <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Proporción.</span></li>
-                    <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Jerarquía visual.</span></li>
-                  </ul>
-                </div>
-                <div class="contenedor-lista">
-                  <h4>ºComunica el mensaje deseado.</h4>
-                  <ul>
-                    <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Tipografía.</span></li>
-                    <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Funcionalidad.</span></li>
-                    <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Alineación.</span></li>
-                    <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Unidad.</span></li>
-                    <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Color.</span></li>
-                  </ul>
-                </div>
-              </div>
+                    <h3>CONCEPTOS DE DISEÑO</h3>
+                    <div class="art09-content">
+                        <div class="contenedor-lista">
+                        <h4>ºAyuda a lograr que un diseño sea funcional</h4>
+                        <ul>
+                            <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Equilibrio.</span></li>
+                            <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Contraste.</span></li>
+                            <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Énfasis.</span></li>
+                            <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Proporción.</span></li>
+                            <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Jerarquía visual.</span></li>
+                        </ul>
+                        </div>
+                        <div class="contenedor-lista">
+                        <h4>ºComunica el mensaje deseado.</h4>
+                        <ul>
+                            <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Tipografía.</span></li>
+                            <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Funcionalidad.</span></li>
+                            <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Alineación.</span></li>
+                            <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Unidad.</span></li>
+                            <li><img src="<?= asset('assets/img/icons/checkmark-circle.svg') ?>" alt="" title=""><span>Color.</span></li>
+                        </ul>
+                        </div>
+                    </div>
             </article>
+            
 
             <h2>CONTACTA con NOSOTROS</h2>
 
@@ -121,7 +123,7 @@
                         <div class="boton" id="boton_modal_envio">Escribir otra consulta</div>
                     </div>
 
-                    <form id="idForAjax" action="/app/artForm02" method="post">
+                    <form id="idForAjax" action=<?= e(app_url('/app/artForm02')) ?>
                         
                         <p class="error" id="errorForm02"></p>
 
@@ -253,7 +255,7 @@
                         </a>
                         </li>
                     </ul>
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1886.901188915529!2d-2.0047191655624914!3d43.29790730427824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd51b013f0513629%3A0x57e4ff3311f619d9!2s%C3%81rea%20Escuela%20de%20Dise%C3%B1o%20y%20Nuevas%20Tecnolog%C3%ADas!5e1!3m2!1ses!2ses!4v1768584957042!5m2!1ses!2ses" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d27797.709152200277!2d-2.019280692396988!3d43.29778607870138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAv.%20Carlos%20I%2C%20Edificio%2015%2C%20Piso%206-%22B%22%2C%2020011%20Donostia%20%2F%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa!5e1!3m2!1ses!2ses!4v1784719392038!5m2!1ses!2ses" width="100%" height="410" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     </div>
                 </div>
             </article>
